@@ -19,8 +19,10 @@
     h3{color:var(--ink);margin-top:26px}
     a{color:var(--link);overflow-wrap:anywhere}
     .card{background:#fff;border:1px solid #ddd1f5;border-radius:24px;padding:clamp(18px,4vw,32px);margin:22px 0;box-shadow:0 8px 24px #3a256613}
-    .muted,.lang{color:var(--muted)}
-    .lang{font-size:15px;margin-top:8px}
+    .muted{color:var(--muted)}
+    .lang{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;font-size:15px}
+    .lang a{display:inline-block;padding:6px 12px;background:#fff;border:1px solid #ddd1f5;border-radius:14px;font-weight:800;text-decoration:none}
+    .lang a:hover{background:#eee2ff}
     .back{display:inline-flex;margin-bottom:22px;text-decoration:none;font-weight:850}
     .notice{border-left:4px solid #a079e1;padding:12px 16px;background:#eee2ff;border-radius:12px}
     a:focus-visible{outline:3px solid var(--link);outline-offset:4px}
@@ -34,15 +36,27 @@
     <div>
       <h1>Cubloom Privacy Policy</h1>
       <p class="muted" style="margin:8px 0 0">Last updated: <time datetime="2026-11-28">November 28, 2026</time></p>
-      <p class="lang">English • Türkçe • Español • 日本語</p>
     </div>
   </div>
+
+  <nav class="lang" aria-label="Languages">
+    <a href="#en" lang="en" hreflang="en">English</a>
+    <a href="#tr" lang="tr" hreflang="tr">Türkçe</a>
+    <a href="#es" lang="es" hreflang="es">Español</a>
+    <a href="#ja" lang="ja" hreflang="ja">日本語</a>
+    <a href="#it" lang="it" hreflang="it">Italiano</a>
+    <a href="#fr" lang="fr" hreflang="fr">Français</a>
+    <a href="#de" lang="de" hreflang="de">Deutsch</a>
+    <a href="#zh-Hans" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    <a href="#ru" lang="ru" hreflang="ru">Русский</a>
+    <a href="#pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+  </nav>
 
   <div class="notice muted">
     Cubloom does not require users to create an account. Third-party services used by the app may process limited technical or advertising-related data as described below.
   </div>
 
-  <div class="card">
+  <div class="card" id="en" lang="en">
     <h2>English</h2>
     <h3>Privacy Policy</h3>
     <p>Cubloom respects your privacy. This policy explains how information may be collected, used and shared when you use the app.</p>
@@ -72,7 +86,7 @@
     <p>Email: <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
   </div>
 
-  <div class="card">
+  <div class="card" id="tr" lang="tr">
     <h2>Türkçe</h2>
     <h3>Gizlilik Politikası</h3>
     <p>Cubloom gizliliğinize saygı duyar. Bu politika, uygulamayı kullanırken bilgilerin nasıl toplanabileceğini, kullanılabileceğini ve paylaşılabileceğini açıklar.</p>
@@ -102,7 +116,7 @@
     <p>E-posta: <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
   </div>
 
-  <div class="card">
+  <div class="card" id="es" lang="es">
     <h2>Español</h2>
     <h3>Política de Privacidad</h3>
     <p>Cubloom respeta su privacidad. Esta política explica cómo se puede recopilar, utilizar y compartir información al usar la aplicación.</p>
@@ -132,7 +146,7 @@
     <p>Correo electrónico: <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
   </div>
 
-  <div class="card">
+  <div class="card" id="ja" lang="ja">
     <h2>日本語</h2>
     <h3>プライバシーポリシー</h3>
     <p>Cubloomはユーザーのプライバシーを尊重します。本ポリシーは、アプリ利用時に情報がどのように収集、使用、共有される可能性があるかを説明します。</p>
@@ -160,6 +174,186 @@
 
     <h3>お問い合わせ</h3>
     <p>メール: <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
+  </div>
+
+  <div class="card" id="it" lang="it">
+    <h2>Italiano</h2>
+    <h3>Informativa sulla privacy</h3>
+    <p>Cubloom rispetta la tua privacy. Questa informativa spiega come le informazioni possono essere raccolte, utilizzate e condivise quando usi l’app.</p>
+
+    <h3>Informazioni raccolte</h3>
+    <p>Cubloom non richiede la creazione di un account. L’app non chiede direttamente nomi, indirizzi e-mail, numeri di telefono, foto, video, contatti o dati sulla posizione precisa.</p>
+
+    <h3>Pubblicità</h3>
+    <p>A partire da Cubloom 1.0.9 gli annunci con ricompensa sono forniti da Unity Ads su iOS e da Google AdMob su Android. Le versioni precedenti per iOS potrebbero continuare a usare AdMob.</p>
+    <p>Questi fornitori possono trattare indirizzi IP, informazioni e identificativi del dispositivo, identificativi pubblicitari ove consentito, e dati sull’uso dell’app e sulle interazioni con gli annunci. Usano questi dati per mostrare e misurare gli annunci, svolgere analisi e prevenire le frodi. AdMob può trattare anche dati diagnostici.</p>
+    <p>Cubloom usa la piattaforma di messaggistica per gli utenti di Google (UMP) per gestire il consenso pubblicitario su entrambe le piattaforme. Se le Opzioni sulla privacy sono disponibili nelle impostazioni del gioco, puoi consultare o modificare lì le tue scelte.</p>
+    <p>Per saperne di più, consulta l’<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">informativa sulla privacy di Unity</a> e l’<a href="https://policies.google.com/privacy">informativa sulla privacy di Google</a>.</p>
+
+    <h3>Analisi e diagnostica</h3>
+    <p>L’app può usare servizi di Google o Firebase per analisi, segnalazioni di arresti anomali, diagnostica e monitoraggio delle prestazioni.</p>
+
+    <h3>Funzionalità e acquisti in-app</h3>
+    <p>Alcune ricompense, monete, missioni o funzioni di avanzamento possono esistere interamente all’interno dell’app. Se vengono offerti acquisti facoltativi in-app, i dati di pagamento vengono trattati da Apple o Google e non vengono conservati da Cubloom.</p>
+
+    <h3>Cancellazione dei dati</h3>
+    <p>Cubloom non offre account utente. Per richiedere la cancellazione dei dati che potrebbero essere associati all’app, contattaci all’indirizzo <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a>.</p>
+
+    <h3>Minori</h3>
+    <p>Cubloom si rivolge a un pubblico generale e non è specificamente destinato ai minori di 13 anni.</p>
+
+    <h3>Contatti</h3>
+    <p>E-mail: <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
+  </div>
+
+  <div class="card" id="fr" lang="fr">
+    <h2>Français</h2>
+    <h3>Politique de confidentialité</h3>
+    <p>Cubloom respecte votre vie privée. Cette politique explique comment des informations peuvent être collectées, utilisées et partagées lorsque vous utilisez l’application.</p>
+
+    <h3>Informations collectées</h3>
+    <p>Cubloom ne requiert pas la création d’un compte. L’application ne demande pas directement votre nom, votre adresse e-mail, votre numéro de téléphone, vos photos, vos vidéos, vos contacts ou votre position précise.</p>
+
+    <h3>Publicité</h3>
+    <p>À partir de Cubloom 1.0.9, les publicités récompensées sont diffusées par Unity Ads sur iOS et par Google AdMob sur Android. Les versions antérieures sur iOS peuvent encore utiliser AdMob.</p>
+    <p>Ces prestataires peuvent traiter les adresses IP, les informations et identifiants d’appareil, les identifiants publicitaires lorsque cela est autorisé, ainsi que les données d’utilisation de l’application et d’interaction avec les publicités. Ils utilisent ces données pour diffuser et mesurer les publicités, effectuer des analyses et prévenir la fraude. AdMob peut également traiter des données de diagnostic.</p>
+    <p>Cubloom utilise la plateforme de messages destinés aux utilisateurs de Google (UMP) pour gérer le consentement publicitaire sur les deux plateformes. Si les Options de confidentialité apparaissent dans les paramètres du jeu, vous pouvez y consulter ou modifier vos choix.</p>
+    <p>Pour en savoir plus, consultez la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity</a> et la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</p>
+
+    <h3>Analyse et diagnostic</h3>
+    <p>L’application peut utiliser des services de Google ou de Firebase pour l’analyse, les rapports de plantage, le diagnostic et le suivi des performances.</p>
+
+    <h3>Fonctionnalités et achats intégrés</h3>
+    <p>Certaines récompenses, pièces, missions ou fonctions de progression peuvent rester entièrement dans l’application. Si des achats intégrés facultatifs sont proposés, les données de paiement sont traitées par Apple ou Google et ne sont pas conservées par Cubloom.</p>
+
+    <h3>Suppression des données</h3>
+    <p>Cubloom ne fournit pas de comptes utilisateur. Pour demander la suppression de données susceptibles d’être associées à l’application, contactez-nous à l’adresse <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a>.</p>
+
+    <h3>Enfants</h3>
+    <p>Cubloom s’adresse à un public général et ne cible pas spécifiquement les enfants de moins de 13 ans.</p>
+
+    <h3>Contact</h3>
+    <p>Adresse e-mail : <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
+  </div>
+
+  <div class="card" id="de" lang="de">
+    <h2>Deutsch</h2>
+    <h3>Datenschutzerklärung</h3>
+    <p>Cubloom respektiert Ihre Privatsphäre. Diese Erklärung beschreibt, wie Informationen bei der Nutzung der App erhoben, verwendet und weitergegeben werden können.</p>
+
+    <h3>Erhobene Informationen</h3>
+    <p>Für Cubloom müssen Sie kein Konto erstellen. Die App fragt Sie nicht direkt nach Namen, E-Mail-Adressen, Telefonnummern, Fotos, Videos, Kontakten oder genauen Standortdaten.</p>
+
+    <h3>Werbung</h3>
+    <p>Ab Cubloom 1.0.9 liefert Unity Ads belohnte Werbung auf iOS und Google AdMob auf Android. Frühere Versionen können auf iOS weiterhin AdMob verwenden.</p>
+    <p>Diese Anbieter können IP-Adressen, Geräteinformationen und Gerätekennungen, soweit zulässig Werbekennungen sowie Informationen zur App-Nutzung und zur Interaktion mit Werbung verarbeiten. Sie nutzen diese Daten zur Ausspielung und Messung von Werbung, zur Analyse und zur Betrugsprävention. AdMob kann außerdem Diagnosedaten verarbeiten.</p>
+    <p>Cubloom verwendet auf beiden Plattformen Googles User Messaging Platform (UMP), um Einwilligungen für Werbung zu verwalten. Wenn in den Spieleinstellungen Datenschutzoptionen angezeigt werden, können Sie Ihre Auswahl dort überprüfen oder ändern.</p>
+    <p>Weitere Informationen finden Sie in der <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Datenschutzerklärung von Unity</a> und der <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+
+    <h3>Analyse und Diagnose</h3>
+    <p>Die App kann Dienste von Google oder Firebase für Analysen, Absturzberichte, Diagnosen und die Überwachung der App-Leistung verwenden.</p>
+
+    <h3>In-App-Funktionen und Käufe</h3>
+    <p>Manche Belohnungen, Münzen, Missionen oder Fortschrittsfunktionen können vollständig innerhalb der App verfügbar sein. Wenn optionale In-App-Käufe angeboten werden, verarbeitet Apple oder Google die Zahlungsinformationen. Cubloom speichert diese Informationen nicht.</p>
+
+    <h3>Löschung von Daten</h3>
+    <p>Cubloom stellt keine Benutzerkonten bereit. Wenn Sie die Löschung von Daten anfragen möchten, die mit der App verbunden sein könnten, kontaktieren Sie uns unter <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a>.</p>
+
+    <h3>Kinder</h3>
+    <p>Cubloom richtet sich an ein allgemeines Publikum und ist nicht speziell für Kinder unter 13 Jahren bestimmt.</p>
+
+    <h3>Kontakt</h3>
+    <p>E-Mail: <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
+  </div>
+
+  <div class="card" id="zh-Hans" lang="zh-Hans">
+    <h2>简体中文</h2>
+    <h3>隐私政策</h3>
+    <p>Cubloom 尊重您的隐私。本政策说明您使用本应用时，相关信息可能如何被收集、使用和共享。</p>
+
+    <h3>我们收集的信息</h3>
+    <p>Cubloom 不要求用户创建账户。本应用不会直接要求您提供姓名、电子邮件地址、电话号码、照片、视频、联系人信息或精确位置信息。</p>
+
+    <h3>广告</h3>
+    <p>从 Cubloom 1.0.9 版开始，iOS 上的激励广告由 Unity Ads 提供，Android 上的激励广告由 Google AdMob 提供。较早的 iOS 版本可能仍使用 AdMob。</p>
+    <p>这些服务商可能处理 IP 地址、设备信息、设备标识符、在获得许可时使用的广告标识符，以及有关应用使用和广告互动的信息。这些信息用于投放和衡量广告、进行分析和防止欺诈。AdMob 还可能处理诊断数据。</p>
+    <p>Cubloom 在两个平台上均使用 Google 的用户消息平台（UMP）管理广告相关同意。如果游戏设置中显示「隐私选项」，您可以在那里查看或更改自己的选择。</p>
+    <p>如需了解详情，请参阅<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 的隐私政策</a>和<a href="https://policies.google.com/privacy">Google 的隐私政策</a>。</p>
+
+    <h3>分析和诊断</h3>
+    <p>本应用可能使用 Google 或 Firebase 的服务进行分析、崩溃报告、诊断和应用性能监测。</p>
+
+    <h3>应用内功能和购买</h3>
+    <p>部分奖励、金币、任务或进度功能可能完全在应用内提供。如果应用提供可选的应用内购买，付款信息由 Apple 或 Google 处理，Cubloom 不会保存这些信息。</p>
+
+    <h3>删除数据</h3>
+    <p>Cubloom 不提供用户账户。如需请求删除可能与本应用相关的数据，请通过 <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a> 联系我们。</p>
+
+    <h3>儿童</h3>
+    <p>Cubloom 面向一般用户群体，并非专门面向 13 岁以下儿童。</p>
+
+    <h3>联系我们</h3>
+    <p>电子邮件：<a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
+  </div>
+
+  <div class="card" id="ru" lang="ru">
+    <h2>Русский</h2>
+    <h3>Политика конфиденциальности</h3>
+    <p>Cubloom уважает вашу конфиденциальность. В этой политике описано, как при использовании приложения могут собираться, использоваться и передаваться сведения.</p>
+
+    <h3>Собираемые сведения</h3>
+    <p>Cubloom не требует создания учётной записи. Приложение не запрашивает напрямую имена, адреса электронной почты, номера телефонов, фотографии, видео, контакты или точные данные о местоположении.</p>
+
+    <h3>Реклама</h3>
+    <p>Начиная с версии Cubloom 1.0.9 рекламу с вознаграждением на iOS показывает Unity Ads, а на Android — Google AdMob. В более ранних версиях для iOS может по-прежнему использоваться AdMob.</p>
+    <p>Эти поставщики могут обрабатывать IP-адреса, сведения об устройствах, идентификаторы устройств, рекламные идентификаторы, если это разрешено, а также сведения об использовании приложения и взаимодействии с рекламой. Эти данные используются для показа рекламы, оценки её эффективности, аналитики и предотвращения мошенничества. AdMob также может обрабатывать диагностические данные.</p>
+    <p>На обеих платформах Cubloom использует платформу Google User Messaging Platform (UMP) для управления согласием на рекламу. Если в настройках игры отображаются параметры конфиденциальности, вы можете проверить или изменить свой выбор там.</p>
+    <p>Дополнительные сведения см. в <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">политике конфиденциальности Unity</a> и <a href="https://policies.google.com/privacy">политике конфиденциальности Google</a>.</p>
+
+    <h3>Аналитика и диагностика</h3>
+    <p>Приложение может использовать сервисы Google или Firebase для аналитики, отчётов о сбоях, диагностики и мониторинга производительности.</p>
+
+    <h3>Функции и покупки в приложении</h3>
+    <p>Некоторые награды, монеты, задания или функции прогресса могут быть полностью реализованы внутри приложения. Если доступны необязательные покупки в приложении, платёжные данные обрабатывает Apple или Google. Cubloom эти данные не хранит.</p>
+
+    <h3>Удаление данных</h3>
+    <p>Cubloom не предоставляет учётных записей пользователей. Запросить удаление данных, которые могут быть связаны с приложением, можно по адресу <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a>.</p>
+
+    <h3>Дети</h3>
+    <p>Cubloom предназначен для широкой аудитории и не ориентирован специально на детей младше 13 лет.</p>
+
+    <h3>Контакты</h3>
+    <p>Электронная почта: <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
+  </div>
+
+  <div class="card" id="pt-BR" lang="pt-BR">
+    <h2>Português (Brasil)</h2>
+    <h3>Política de privacidade</h3>
+    <p>O Cubloom respeita a sua privacidade. Esta política explica como as informações podem ser coletadas, usadas e compartilhadas quando você usa o aplicativo.</p>
+
+    <h3>Informações que coletamos</h3>
+    <p>O Cubloom não exige a criação de uma conta. O aplicativo não solicita diretamente nomes, endereços de e-mail, números de telefone, fotos, vídeos, contatos ou dados de localização precisa.</p>
+
+    <h3>Publicidade</h3>
+    <p>A partir do Cubloom 1.0.9, os anúncios com recompensa são fornecidos pelo Unity Ads no iOS e pelo Google AdMob no Android. Versões anteriores para iOS ainda podem usar o AdMob.</p>
+    <p>Esses fornecedores podem processar endereços IP, informações e identificadores do dispositivo, identificadores de publicidade quando permitido, bem como dados sobre o uso do aplicativo e a interação com os anúncios. Eles usam essas informações para exibir e medir anúncios, realizar análises e prevenir fraudes. O AdMob também pode processar dados de diagnóstico.</p>
+    <p>O Cubloom usa a Plataforma de Mensagens do Usuário do Google (UMP) para gerenciar o consentimento de publicidade nas duas plataformas. Quando as Opções de privacidade estiverem disponíveis nas configurações do jogo, você poderá consultar ou alterar suas escolhas nessa seção.</p>
+    <p>Para saber mais, consulte a <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">política de privacidade da Unity</a> e a <a href="https://policies.google.com/privacy">política de privacidade do Google</a>.</p>
+
+    <h3>Análise e diagnóstico</h3>
+    <p>O aplicativo pode usar serviços do Google ou do Firebase para análise, relatórios de falhas, diagnóstico e monitoramento de desempenho.</p>
+
+    <h3>Recursos e compras no aplicativo</h3>
+    <p>Alguns prêmios, moedas, missões ou recursos de progresso podem existir inteiramente no aplicativo. Se houver compras opcionais no aplicativo, os dados de pagamento serão processados pela Apple ou pelo Google e não serão armazenados pelo Cubloom.</p>
+
+    <h3>Exclusão de dados</h3>
+    <p>O Cubloom não oferece contas de usuário. Para solicitar a exclusão de dados que possam estar associados ao aplicativo, entre em contato pelo endereço <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a>.</p>
+
+    <h3>Crianças</h3>
+    <p>O Cubloom destina-se ao público geral e não é direcionado especificamente a crianças menores de 13 anos.</p>
+
+    <h3>Contato</h3>
+    <p>E-mail: <a href="mailto:uygulamadunyasi26@gmail.com">uygulamadunyasi26@gmail.com</a></p>
   </div>
 </div>
 </body>
